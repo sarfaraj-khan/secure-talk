@@ -1,0 +1,5 @@
+*.log
+*.flag
+uploads/
+loc.txt
+config.local.php

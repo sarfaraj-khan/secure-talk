@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /db.php
+Disallow: /loc.txt
+Disallow: /auth.php
+Disallow: /uploads/
